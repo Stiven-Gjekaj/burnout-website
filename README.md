@@ -55,5 +55,5 @@ After a change to `public/assets/favicon.svg`, render the two PNG icons again:
 
 ## Licence
 
-MIT, in [LICENSE](LICENSE). The wordmark is the one in the
+CC BY-NC 4.0, in [LICENSE](LICENSE). You can fork, change, and share it with credit, but not for a commercial purpose. Burnout itself stays under the MIT License. The wordmark is the one in the
 Burnout repository.
